@@ -1,4 +1,4 @@
-# Orienteerumise meeskond:
+## Orienteerumise meeskond:
 
 * Siim Neljandik - Projektijuht, programmeerija
 * Meelis Tapo - programmeerija
