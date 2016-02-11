@@ -1,5 +1,5 @@
 ## Orienteerumise meeskond:
 
-* Siim Neljandik - Projektijuht, programmeerija
-* Meelis Tapo - programmeerija
-* Mariana Urvik - programmeerija, disainer
+* Siim Neljandik - Projekti haldaja, arendaja
+* Meelis Tapo - Arendaja
+* Mariana Urvik - Arendaja, disainer
