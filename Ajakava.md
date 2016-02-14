@@ -11,10 +11,7 @@ Projekti ajakava kokkuvõetuna. Kõik asub ka Githubi issues'i all.
 2)Andmebaasi loomine  
 3)Mitmekeelne kasutajaliides (est+eng)
 
-Alates sellest etapist on igal etapil tähtis:  
-2) valid HTML 1p  
-3) valid CSS 1p  
-4) koodi eraldus 1p  
+Alates sellest etapist on igal etapil tähtis vormistus ja valiidsus  
 
 **3. etapp(3n) 27.03**  
 1) Andmete salvestamine andmebaasi  
