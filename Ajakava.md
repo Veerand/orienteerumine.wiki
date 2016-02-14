@@ -30,7 +30,7 @@ Alates sellest etapist on igal etapil tähtis:
 
 **5. etapp(2n) 24.04**  
 1) Meldimise järel näidatakse lehte, millele kasutaja soovis minna  
-2) Päringute arvu ja mahu piiramine 
+2) Päringute arvu ja mahu piiramine  
 3) AJAX  
 4) AJAX viited (bookmarks)  
 
